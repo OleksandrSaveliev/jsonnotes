@@ -14,6 +14,7 @@ public class JsonNoteDataService extends FileNoteDataService {
 
     /**
      * Create a new single instance of {@link JsonNoteDataService}
+     *
      * @param dataPath Absolute path to the directory where {@link Note notes} are stored
      * @return {@link JsonNoteDataService}
      * @throws IllegalArgumentException Thrown when no dataPath is specified and no {@link JsonNoteDataService#_instance} is available
